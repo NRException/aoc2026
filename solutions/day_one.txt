@@ -1,0 +1,4 @@
+most significant data [(6, "206"), (6, "284"), (7, "737")]
+when multiplied 43117448
+least significant data [(1, "129"), (1, "746"), (2, "100")]
+when multiplied 9623400
