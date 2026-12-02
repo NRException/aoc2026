@@ -17,7 +17,6 @@ fn get_most_significant_occurences(path: &str) -> Vec<(usize,String)> {
     t.split_at(t.len()-3).1.into()
 }
 
-
 /// Returns a Vec<usize, String> of least significant occurances, copies data and is inefficient
 /// returned vec is max size(3)
 /// O(N)
