@@ -1,3 +1,5 @@
+/// Gets next instruction in sequence and adds distance to data_pointer
+/// O(N)
 fn get_instruction_distance(data_pointer: &mut usize, instruction: char, data: &String) {
     //let trimmed_data_split: Vec<char> = data.split_at(*data_pointer).1.chars().collect();
     let data_chars: Vec<char> = data.chars().collect();
@@ -14,6 +16,7 @@ fn get_instruction_distance(data_pointer: &mut usize, instruction: char, data: &
     }
 }
 
+/// Solves day 2
 pub fn solve() {
     let track = (0..1000).map(|_| "roygbv").collect::<String>();
 
